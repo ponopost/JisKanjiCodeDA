@@ -1,0 +1,56 @@
+
+#include "res.h"
+
+VERSION id 1 "0.8.2"
+
+form id DA_FORM_ID at (2 96 156 62)
+	modal
+	savebehind
+	helpid DA_HELP_ID
+begin
+	title "jis kanji code"
+	button "Copy"   id COPY_BUTTON_ID   at (120 47 33 12) nonusable
+	button "Insert" id INSERT_BUTTON_ID at (120 47 33 12) nonusable
+	button "\005" id LUP_BUTTON_ID   at (106 14 10 10) font 3 noframe
+	button "\006" id LDOWN_BUTTON_ID at (106 51 10 10) font 3 noframe
+	graffitistateindicator at (140 16)
+	field id CODE_FILED_ID   at (120 32 40 auto) leftalign font 1 noneditable multiplelines
+	field id SAMPLE_FILED_ID at (120 15 32 auto) leftalign font 2 noneditable
+end
+
+//	button "-" id CODE_FILED_ID at (120 32 40 12) noframe
+
+//	button " "    id COPY_BUTTON_ID  at (120 15 33 12)
+//	graffitistateindicator at (140 48)
+//	graffitistateindicator at (133 0)
+
+string id DA_HELP_ID ""\
+	"jis kanji code DA\n"\
+	"\tver.0.8.2\n"\
+	"\n"\
+	"Japanese specific only\n"\
+	"\n"\
+	"(c)1998-1999 by Hiroshi.Ono\n"\
+	"<pono@post.email.ne.jp>\n"\
+	"\n"\
+	"http://www.vector.co.jp/\n"\
+	"authors/VA001529/\n"\
+	"\n"\
+	"Graffiti に文字を入力すると、\n"\
+	"表\示位置を移動できます。\n"\
+	"\n"\
+	"space=$2121\n"\
+	"a=$3021 亜\tk=$323C 下\n"\
+	"s=$3A33 些\tt=$423E 他\n"\
+	"n=$4660 奈\th=$4743 巴\n"\
+	"m=$4B60 摩\ty=$4C69 也\n"\
+	"r=$4D65 羅\tw=$4F41 倭\n"
+
+alert id INFO_DIALOG_ID
+	information
+begin
+	title "jis kanji code DA"
+	MESSAGE "Font ^1pt\nSJis ^2\nAddress ^3"
+	BUTTONS "Close"
+END
+
